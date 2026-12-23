@@ -476,16 +476,6 @@ This project demonstrates practical frontend development, cloud-based backend in
 
 ---
 
-## 👩‍💻 Developer
-
-**Srushti Pujari**
-
-Computer Science Engineering Student
-
-Interested in Full Stack Web Development and Software Development.
-
----
-
 ## 🙏 Acknowledgements
 
 - React
