@@ -101,17 +101,13 @@ Manage selected food items, quantities and order totals.
 
 ![Shopping Cart](screenshots/mycartfe.png)
 
-### 5. Login Page
+### 4. Signup and Login
 
-User login with Firebase Authentication.
+Create a demo account and log in to access personalized features.
 
-![Login](screenshots/loginfe.png)
-
-### 6. Signup Page
-
-Create a new customer account.
-
-![Signup](screenshots/signupfe.png)
+| Signup | Login |
+|--------|-------|
+| ![Signup Page](screenshots/signupfe.png) | ![Login Page](screenshots/loginfe.png) |
 
 ### 7. Checkout Page
 
